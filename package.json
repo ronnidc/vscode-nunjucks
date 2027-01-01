@@ -130,10 +130,10 @@
 		"publish:ovsx": "ovsx publish"
 	},
 	"devDependencies": {
-		"@vscode/test-electron": "^3.1.0",
-		"@vscode/vsce": "^4.1.0",
-		"mocha": "^12.0.1",
-		"ovsx": "^1.2.0",
+		"@vscode/test-electron": "^4.0.0",
+		"@vscode/vsce": "^4.1.1",
+		"mocha": "^12.0.3",
+		"ovsx": "^1.5.0",
 		"vscode-tmgrammar-test": "^0.1.3"
 	}
 }
